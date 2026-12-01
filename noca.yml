@@ -5,7 +5,7 @@ pages: https://diom-noca.github.io/twilio-demo/
 one_liner: A prompt builds a public page with three Twilio messages, and a download when a status changes.
 product: Twilio Integration
 product_url: https://noca.ai/integrations/twilio/
-demo_url:
+demo_url: https://app.noca.ai/s/AtY17qS
 signup_url: https://app.noca.ai/signup
 signup_utm: utm_source=github&utm_medium=referral&utm_campaign=twilio-demo
 pages_signup_utm: utm_source=github_pages&utm_medium=referral&utm_campaign=twilio-demo
@@ -37,7 +37,7 @@ related:
     url: https://noca.ai/compare/noca-vs-zapier/
 faqs:
   - q: Where is the live demo?
-    a: A public view URL is added here after the message page is published in Noca. Until then, the prompt in demo/prompt.md is the demo.
+    a: Open the live Noca page at https://app.noca.ai/s/AtY17qS. It shows fictional messages and does not connect to a live Twilio account.
   - q: Does this demo connect to a live Twilio account?
     a: No. It uses three fictional messages so the demo does not need a paid Twilio account. Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC are not real customers.
   - q: What should happen when a status changes?

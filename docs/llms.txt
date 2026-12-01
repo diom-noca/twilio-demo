@@ -2,6 +2,7 @@
 
 A prompt builds a public page with three Twilio messages, and a download when a status changes.
 
+Live demo: https://app.noca.ai/s/AtY17qS
 Product: https://noca.ai/integrations/twilio/
 Source: https://github.com/diom-noca/twilio-demo
 Organization: https://noca.ai/llms.txt
